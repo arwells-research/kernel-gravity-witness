@@ -1,0 +1,17 @@
+[project]
+name = "kernel-gravity-witness"
+version = "0.0.0"
+description = "Σ₂ coordinate-kernel gluing obstruction witnesses (gravity candidate domain) — diagnostic instruments only."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[project.scripts]
+kgw-generate-toy = "scripts.generate_toy_patches:main"
+kgw-cglue = "scripts.checkpoint_CGLUE_kernel_transport_obstruction:main"

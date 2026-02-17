@@ -1,0 +1,18 @@
+# Internal orchestration (never public)
+handoff/
+docs/SESSION_HANDOFF.md
+
+# Calibration artifacts
+results/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# OS artifacts
+.DS_Store
+

@@ -2,8 +2,10 @@
 handoff/
 docs/SESSION_HANDOFF.md
 
-# Calibration artifacts
-results/
+# Calibration artifacts (generated; never committed)
+results/**
+!results/.gitkeep
+!results/atlas/.gitkeep
 
 # Python
 __pycache__/

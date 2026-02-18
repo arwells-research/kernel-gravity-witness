@@ -187,6 +187,27 @@ Acceptance validation runner:
 
     scripts/run_acceptance.py
 
+## Certification (Schema + Predicate Layer)
+
+This repository produces witness outputs (transport obstruction invariants).
+To certify and summarize those outputs using the canonical admissibility schema layer:
+
+    pip install -e ../sigma-gravity-admissibility
+
+Then run:
+
+    python scripts/certify_outputs.py \
+        --glob "results/**/*.json" \
+        --out results/atlas/cglue_atlas.csv
+
+This produces:
+
+    results/atlas/cglue_atlas.csv
+    results/atlas/cglue_atlas.report.json
+
+Rejection indicates structural schema incompatibility or numerical invalidity,
+not a physical interpretation of the transport itself.
+
 ---
 
 # 7. Calibration Model vs Witness Instrument
